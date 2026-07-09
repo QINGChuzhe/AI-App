@@ -1,0 +1,42 @@
+.gradle/
+/local.properties
+/.idea/
+/.gradle/
+/build/
+/captures/
+.externalNativeBuild/
+.gradle
+*.iml
+
+# Kotlin
+**/build/
+
+# Android Studio Navigation Editor temp files
+.navigation/
+
+# Crashlytics
+crashlytics.properties
+
+# Built application files
+*.apk
+*.ap_
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+
+# Log Files
+*.log
+
+# Android Studio specific
+.idea
+.DS_Store
+
+# Keystore
+*.jks
